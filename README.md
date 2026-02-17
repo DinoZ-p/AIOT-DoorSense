@@ -8,7 +8,7 @@ An intelligent IoT door lock system that integrates ESP32 microcontrollers, a Py
 
 - Python 3.7 or later
 - MicroPython firmware for ESP32
-- Xcode 14.0 or later (for iOS app)
+- Xcode 14.0 or later for iOS app, or use the test version after uploading.
 - Google Gemini API key (for voice recognition)
 - WiFi network (all devices must be on the same network)
 
@@ -50,7 +50,7 @@ An intelligent IoT door lock system that integrates ESP32 microcontrollers, a Py
    - Enter server IP when prompted
 
 3. **Launch iOS app:**
-   - Build and run in Xcode
+   - Build and run in Xcode(, or upload to TestFlight and then download a test version from online)
    - Enter server IP and Gemini API key in settings
 
 ## System Overview
@@ -79,7 +79,8 @@ This project implements a three-tier distributed architecture:
    - Password verification via keypad input
    - Visual feedback on OLED display
    - Audio feedback via buzzer
-
+   - Password verfication logic
+   
 3. **Mobile Control**
    - Remote lock/unlock commands
    - Password change functionality
