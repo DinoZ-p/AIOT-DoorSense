@@ -138,6 +138,9 @@ Commands are queued on the server and retrieved by ESP32 via polling:
 - **Email:** Use Gmail app password (not account password)
 - **Face detection:** Check lighting and camera focus
 
+## Demo Video
+- https://youtu.be/C8YxgMMNbao
+
 ## License
 
 This project is developed for educational purposes.
